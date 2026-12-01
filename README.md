@@ -7,8 +7,7 @@
   <strong>A Predictive Analytics & Inventory Optimization Decision Support System for Pharmaceutical Supply Chains in Emerging Markets</strong>
 </p>
 <p align="center">
-  Nilai University · Bachelor of Computer Science (Data Science) (Hons) Final Year Project<br/>
-  Author: <strong>Hamse Mohamed Ismail</strong> · Supervisor: <strong>Mr. Izrulfizal Saufihamizal Bin Ibrahim</strong>
+  Final Year Project
 </p>
 
 ---
