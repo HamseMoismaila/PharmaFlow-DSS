@@ -62,9 +62,3 @@ npm install
 npm run dev
 ```
 Open `http://127.0.0.1:5173/`.
-
----
-
-## License
-
-MIT License — open-source academic prototype for reproducible research.
