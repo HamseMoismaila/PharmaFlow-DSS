@@ -7,7 +7,7 @@
   <strong>A Predictive Analytics & Inventory Optimization Decision Support System for Pharmaceutical Supply Chains in Emerging Markets</strong>
 </p>
 <p align="center">
-  Final Year Project
+  Final Year Project · Data-Driven Healthcare Supply Chain Intelligence
 </p>
 
 ---
